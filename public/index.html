@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра: Знайди цифри</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Главная страница -->
+    <div id="main-page" class="page active">
+        <div class="container">
+            <h1 class="game-title">Знайди цифри</h1>
+            <button id="start-game" class="btn">Почати гру</button>
+        </div>
+    </div>
+
+    <!-- Страница игры -->
+    <div id="game-page" class="page">
+        <div class="game-header">
+            <button id="restart-game" class="btn">Почати з початку</button>
+            <div class="timer">Залишилось: <span id="time">60</span> сек</div>
+        </div>
+        
+        <div id="game-field" class="game-field"></div>
+        
+        <div id="message" class="message"></div>
+        
+        <!-- Статистика -->
+        <div class="stats">
+            <h3>Статистика</h3>
+            <table id="stats-table">
+                <thead>
+                    <tr>
+                        <th>Спроба</th>
+                        <th>Час</th>
+                        <th>Результат</th>
+                    </tr>
+                </thead>
+                <tbody id="stats-body">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
